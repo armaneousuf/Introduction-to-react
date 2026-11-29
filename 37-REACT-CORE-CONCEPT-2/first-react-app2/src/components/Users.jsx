@@ -12,7 +12,7 @@ export default function Users({ usersPromise }) {
           <div style={styles}>
             <p>{name}</p>
             <p>{email}</p>
-            <p style={{textDecoration: 'underline wavy #0077ff 2px'}}>{company.name}</p>
+            <p style={{textDecoration: 'underline wavy #007700 2px'}}>{company.name}</p>
           </div>
         </li>
       ))}
