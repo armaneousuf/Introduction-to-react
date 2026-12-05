@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Mouse",
+    "category": "Electronics",
+    "price": 18.99,
+    "rating": 4.5,
+    "inStock": true,
+    "image": "https://picsum.photos/seed/mouse/300/200"
+  },
+  {
+    "id": 2,
+    "name": "Mechanical Keyboard",
+    "category": "Electronics",
+    "price": 54.5,
+    "rating": 4.8,
+    "inStock": true,
+    "image": "https://picsum.photos/seed/keyboard/300/200"
+  },
+  {
+    "id": 3,
+    "name": "Cotton T-Shirt",
+    "category": "Clothing",
+    "price": 9.99,
+    "rating": 4.1,
+    "inStock": false,
+    "image": "https://picsum.photos/seed/tshirt/300/200"
+  },
+  {
+    "id": 4,
+    "name": "Running Shoes",
+    "category": "Footwear",
+    "price": 42.0,
+    "rating": 4.3,
+    "inStock": true,
+    "image": "https://picsum.photos/seed/shoes/300/200"
+  },
+  {
+    "id": 5,
+    "name": "Stainless Steel Bottle",
+    "category": "Home",
+    "price": 12.75,
+    "rating": 4.6,
+    "inStock": true,
+    "image": "https://picsum.photos/seed/bottle/300/200"
+  },
+  {
+    "id": 6,
+    "name": "Notebook Pack (3 pcs)",
+    "category": "Stationery",
+    "price": 6.25,
+    "rating": 4.0,
+    "inStock": true,
+    "image": "https://picsum.photos/seed/notebook/300/200"
+  },
+  {
+    "id": 7,
+    "name": "Desk Lamp",
+    "category": "Home",
+    "price": 22.4,
+    "rating": 4.4,
+    "inStock": false,
+    "image": "https://picsum.photos/seed/lamp/300/200"
+  },
+  {
+    "id": 8,
+    "name": "Backpack",
+    "category": "Accessories",
+    "price": 31.0,
+    "rating": 4.7,
+    "inStock": true,
+    "image": "https://picsum.photos/seed/backpack/300/200"
+  }
+]
