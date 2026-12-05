@@ -1,11 +1,16 @@
 import { use, useState } from "react";
+import Product from "./Product";
 
-export default function Product({ fetchProducts }) {
+export default function Products({ fetchProducts }) {
   const products = use(fetchProducts);
   const [search, setSearch] = useState("");
   const filteredProduct = products.filter((product) =>
     product.name.toLowerCase().includes(search.toLowerCase()),
   );
+
+  const cards = filteredProduct.map((product) => {
+    return <Product key={product.id} product={product} />
+  })
 
   return (
     <main>
@@ -21,24 +26,7 @@ export default function Product({ fetchProducts }) {
         />
       </div>
       {filteredProduct.length === 0 && <p className="unmatched-product">Nothing found</p>}
-      {
-        <div className="grid">
-          {filteredProduct.map(
-            ({ id, name, category, price, rating, inStock, image }) => (
-              <div key={id} className="card">
-                <img src={image} alt={name} />
-                <h3>{name}</h3>
-                <p>{category}</p>
-                <p className="price">${price}</p>
-                <p>⭐ {rating}</p>
-                <span className={`badge ${inStock ? "in" : "out"}`}>
-                  {inStock ? "In stock" : "Out of stock"}
-                </span>
-              </div>
-            ),
-          )}
-        </div>
-      }
+      <div className="grid">{cards}</div>
     </main>
   );
 }
