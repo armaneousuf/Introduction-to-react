@@ -70,5 +70,149 @@
     "rating": 4.7,
     "inStock": true,
     "image": "https://picsum.photos/seed/backpack/300/200"
+  },
+  {
+    "id": 9,
+    "name": "Bluetooth Headphones",
+    "category": "Electronics",
+    "price": 39.99,
+    "rating": 4.4,
+    "inStock": true,
+    "image": "https://picsum.photos/seed/headphones/300/200"
+  },
+  {
+    "id": 10,
+    "name": "USB-C Charger 65W",
+    "category": "Electronics",
+    "price": 24.5,
+    "rating": 4.6,
+    "inStock": true,
+    "image": "https://picsum.photos/seed/charger/300/200"
+  },
+  {
+    "id": 11,
+    "name": "Denim Jacket",
+    "category": "Clothing",
+    "price": 48.0,
+    "rating": 4.2,
+    "inStock": true,
+    "image": "https://picsum.photos/seed/jacket/300/200"
+  },
+  {
+    "id": 12,
+    "name": "Hooded Sweatshirt",
+    "category": "Clothing",
+    "price": 29.99,
+    "rating": 4.5,
+    "inStock": false,
+    "image": "https://picsum.photos/seed/hoodie/300/200"
+  },
+  {
+    "id": 13,
+    "name": "Leather Sandals",
+    "category": "Footwear",
+    "price": 26.0,
+    "rating": 3.9,
+    "inStock": true,
+    "image": "https://picsum.photos/seed/sandals/300/200"
+  },
+  {
+    "id": 14,
+    "name": "Yoga Mat",
+    "category": "Sports",
+    "price": 17.5,
+    "rating": 4.3,
+    "inStock": true,
+    "image": "https://picsum.photos/seed/yogamat/300/200"
+  },
+  {
+    "id": 15,
+    "name": "Football",
+    "category": "Sports",
+    "price": 14.99,
+    "rating": 4.6,
+    "inStock": true,
+    "image": "https://picsum.photos/seed/football/300/200"
+  },
+  {
+    "id": 16,
+    "name": "Badminton Racket Set",
+    "category": "Sports",
+    "price": 21.0,
+    "rating": 4.1,
+    "inStock": false,
+    "image": "https://picsum.photos/seed/badminton/300/200"
+  },
+  {
+    "id": 17,
+    "name": "Face Wash",
+    "category": "Beauty",
+    "price": 7.5,
+    "rating": 4.0,
+    "inStock": true,
+    "image": "https://picsum.photos/seed/facewash/300/200"
+  },
+  {
+    "id": 18,
+    "name": "Sunscreen SPF 50",
+    "category": "Beauty",
+    "price": 11.25,
+    "rating": 4.5,
+    "inStock": true,
+    "image": "https://picsum.photos/seed/sunscreen/300/200"
+  },
+  {
+    "id": 19,
+    "name": "Non-Stick Frying Pan",
+    "category": "Kitchen",
+    "price": 19.9,
+    "rating": 4.2,
+    "inStock": true,
+    "image": "https://picsum.photos/seed/fryingpan/300/200"
+  },
+  {
+    "id": 20,
+    "name": "Electric Kettle",
+    "category": "Kitchen",
+    "price": 27.0,
+    "rating": 4.7,
+    "inStock": true,
+    "image": "https://picsum.photos/seed/kettle/300/200"
+  },
+  {
+    "id": 21,
+    "name": "Knife Set (5 pcs)",
+    "category": "Kitchen",
+    "price": 33.5,
+    "rating": 4.4,
+    "inStock": false,
+    "image": "https://picsum.photos/seed/knives/300/200"
+  },
+  {
+    "id": 22,
+    "name": "JavaScript Handbook",
+    "category": "Books",
+    "price": 15.0,
+    "rating": 4.8,
+    "inStock": true,
+    "image": "https://picsum.photos/seed/jsbook/300/200"
+  },
+  {
+    "id": 23,
+    "name": "Gaming Controller",
+    "category": "Gaming",
+    "price": 35.0,
+    "rating": 4.3,
+    "inStock": true,
+    "image": "https://picsum.photos/seed/controller/300/200"
+  },
+  {
+    "id": 24,
+    "name": "Mouse Pad XL",
+    "category": "Gaming",
+    "price": 8.99,
+    "rating": 4.6,
+    "inStock": true,
+    "image": "https://picsum.photos/seed/mousepad/300/200"
   }
 ]

@@ -1,0 +1,15 @@
+:root {
+  --bg: #14161c;
+  --surface: #1e212b;
+  --surface-hover: #262a36;
+  --border: #2e3240;
+  --text: #e6e8ee;
+  --text-muted: #9aa0b0;
+  --accent: #818cf8;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+}
