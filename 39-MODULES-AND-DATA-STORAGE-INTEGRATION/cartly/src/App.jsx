@@ -1,6 +1,6 @@
 import { Suspense } from 'react'
 import './App.css'
-import Product from './components/Product'
+import Product from './components/Products'
 
 async function getProducts() {
   const res = await fetch('../public/products.json')
