@@ -115,6 +115,38 @@
   width: 100%;
 }
 
+.cart-btn {
+  margin-top: auto;
+  padding: 10px 16px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #fff;
+  background: var(--accent, #2563eb);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+
+  box-shadow:
+    0 5px 0 color-mix(in srgb, var(--accent, #2563eb) 70%, #000),
+    0 8px 12px rgba(0, 0, 0, 0.2);
+  transform: translateY(0);
+  transition:
+    transform 0.1s ease,
+    box-shadow 0.1s ease,
+    filter 0.15s ease;
+}
+
+.cart-btn:hover {
+  filter: brightness(1.06);
+}
+
+.cart-btn:active {
+  transform: translateY(4px);
+  box-shadow:
+    0 1px 0 color-mix(in srgb, var(--accent, #2563eb) 70%, #000),
+    0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
 main {
   padding: 20px;
 }

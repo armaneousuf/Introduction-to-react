@@ -1,4 +1,4 @@
-export default function Product({product}) {
+export default function Product({product, handleCart}) {
   const { id, name, category, price, rating, inStock, image } = product
   return (
     <>
@@ -11,6 +11,7 @@ export default function Product({product}) {
         <span className={`badge ${inStock ? "in" : "out"}`}>
           {inStock ? "In stock" : "Out of stock"}
         </span>
+        <button onClick={() => {handleCart(product)}} className="cart-btn">Add to cart</button>
       </div>
     </>
   );
