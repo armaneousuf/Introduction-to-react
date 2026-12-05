@@ -8,7 +8,7 @@ export default function Product({ fetchProducts }) {
   );
 
   return (
-    <>
+    <main>
       <h2>There are {products.length} products available</h2>
       <div className="search-box">
         <label htmlFor="search">Search products</label>
@@ -20,22 +20,25 @@ export default function Product({ fetchProducts }) {
           onChange={(e) => setSearch(e.target.value)}
         />
       </div>
-      <div className="grid">
-        {filteredProduct.map(
-          ({ id, name, category, price, rating, inStock, image }) => (
-            <div key={id} className="card">
-              <img src={image} alt={name} />
-              <h3>{name}</h3>
-              <p>{category}</p>
-              <p className="price">${price}</p>
-              <p>⭐ {rating}</p>
-              <span className={`badge ${inStock ? "in" : "out"}`}>
-                {inStock ? "In stock" : "Out of stock"}
-              </span>
-            </div>
-          ),
-        )}
-      </div>
-    </>
+      {filteredProduct.length === 0 && <p className="unmatched-product">Nothing found</p>}
+      {
+        <div className="grid">
+          {filteredProduct.map(
+            ({ id, name, category, price, rating, inStock, image }) => (
+              <div key={id} className="card">
+                <img src={image} alt={name} />
+                <h3>{name}</h3>
+                <p>{category}</p>
+                <p className="price">${price}</p>
+                <p>⭐ {rating}</p>
+                <span className={`badge ${inStock ? "in" : "out"}`}>
+                  {inStock ? "In stock" : "Out of stock"}
+                </span>
+              </div>
+            ),
+          )}
+        </div>
+      }
+    </main>
   );
 }

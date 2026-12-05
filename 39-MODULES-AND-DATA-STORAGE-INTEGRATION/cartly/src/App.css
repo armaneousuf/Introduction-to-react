@@ -107,3 +107,14 @@
   border-color: var(--accent);
   box-shadow: 0 0 0 3px rgba(129, 140, 248, 0.25);
 }
+
+.unmatched-product {
+  font-size: 2rem;
+  color: #fff;
+  display: block;
+  width: 100%;
+}
+
+main {
+  padding: 20px;
+}
